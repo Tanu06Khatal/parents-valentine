@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happy Valentine’s Day ❤️</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Happy Valentine’s Day 💖</h1>
+      <p class="subtitle">For my lovely Mom & Dad</p>
+
+      <p class="text">Will you always be my forever heroes? 🥰</p>
+
+      <!-- Intro overlay: big teddy shown on first load -->
+      <div
+        id="introOverlay"
+        class="overlay"
+        role="dialog"
+        aria-label="Surprise"
+      >
+        <div class="overlay-content">
+          <button id="teddyBtn" class="teddy-overlay" onclick="startIntro()">
+            🧸
+          </button>
+          <p class="overlay-text">Tap the teddy to open a surprise</p>
+        </div>
+      </div>
+
+      <!-- Intro slider (hidden until teddy is clicked) -->
+      <div
+        id="introSlider"
+        class="slider"
+        aria-hidden="true"
+        style="display: none"
+      >
+        <img src="assets/Mumma_Papa_1.jpeg" class="intro-slide" />
+        <img src="assets/Mumma_Papa_2.jpeg" class="intro-slide" />
+        <img src="assets/Mumma_Papa_3.jpeg" class="intro-slide" />
+      </div>
+
+      <button onclick="nextPage()">Yes ❤️</button>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
